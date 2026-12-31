@@ -42,16 +42,49 @@ An interactive Student Performance Dashboard developed using Microsoft Excel to 
 
 ![Student Performance Dashboard](images/dashboard_preview.png)
 
+## Key Findings and Insights
+
+### Key Performance Indicators (KPIs)
+
+| Metric | Value |
+|--------|------:|
+| Total Students | 5,000 |
+| Pass Rate | 70.32% |
+| Failed Students | 1,484 |
+| Failure Rate | 29.68% |
+| Average Total Marks | 69.24 |
+| Average Attendance | 82.59% |
+| Average CGPA | 2.77 |
+
+### Key Observations
+
+- **Student Success Rate:** 70.32% of students successfully passed, while 29.68% did not pass.
+
+- **Academic Performance:** The average total marks of 69.24 and an average CGPA of 2.77 indicate room for academic improvement.
+
+- **Attendance Analysis:** Although average attendance was 82.59%, nearly 30% of students did not pass.
+
+- **Performance Comparison:** Interactive slicers enable comparisons across departments, semesters, academic years, and countries.
+
+### Recommendations
+
+- Explore targeted academic support for students who did not pass.
+- Investigate the relationship between attendance and academic performance.
+- Identify departments and semesters that may require additional support.
+- Monitor academic performance trends over time to support informed decision-making.
+
 ## Repository Structure
 
-    Excel-Student-Performance-Dashboard/
-    ├── README.md
-    ├── dataset/
-    │   └── student_performance.csv
-    ├── dashboard/
-    │   └── Student_Performance_Dashboard.xlsx
-    └── images/
-        └── dashboard_preview.png
+```text
+Student-Performance-Dashboard/
+├── README.md
+├── dataset/
+│   └── student_performance.csv
+├── dashboard/
+│   └── Student_Performance_Dashboard.xlsx
+└── images/
+    └── dashboard_preview.png
+```
 
 ## Key Learning Outcomes
 
@@ -60,6 +93,7 @@ An interactive Student Performance Dashboard developed using Microsoft Excel to 
 - PivotTable-based analysis
 - KPI selection and presentation
 - Analytical storytelling
+- Data-driven decision-making
 
 ## How to Use
 
